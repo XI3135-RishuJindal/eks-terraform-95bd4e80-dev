@@ -1,0 +1,21 @@
+# Implementation Tasks – User Management Service
+
+- [ ] Define User and Session data models (User, Session/Token) in codebase.
+- [ ] Implement UserRepository and SessionRepository for PostgreSQL.
+- [ ] Create REST endpoints in UserController for registration, login, logout, profile, password reset.
+- [ ] Implement AuthService for authentication, token issuance, and validation.
+- [ ] Integrate NotificationClient for OTP/MFA flows.
+- [ ] Implement PasswordResetService with OTP validation and password update logic.
+- [ ] Configure OAuth2/JWT security (JwtTokenProvider, OAuth2Config).
+- [ ] Enforce RBAC in all endpoints.
+- [ ] Add input validation and error handling for all APIs.
+- [ ] Implement secure password hashing and storage.
+- [ ] Integrate with FileStorageClient if user documents are required.
+- [ ] Add logging for authentication and security events.
+- [ ] Write unit and integration tests for all endpoints and services.
+- [ ] Set up monitoring and metrics (Prometheus, Grafana).
+- [ ] Document API endpoints and usage.
+- [ ] Ensure compliance with UAE PDPL and ISO 27001.
+- [ ] Add retry/circuit breaker logic for Notification Service integration.
+- [ ] TODO: Clarify mapping of feature IDs to this service.
+- [ ] TODO: Complete detailed class/method breakdown (C4) if required.
